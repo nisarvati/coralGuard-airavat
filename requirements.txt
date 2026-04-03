@@ -1,0 +1,16 @@
+prophet
+xarray
+netCDF4
+scipy
+numpy
+pandas
+requests
+google-generativeai
+fastapi
+uvicorn
+plotly
+streamlit
+pydeck
+dtaidistance
+python-dotenv
+apscheduler
